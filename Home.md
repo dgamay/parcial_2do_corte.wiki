@@ -1,4 +1,30 @@
 Welcome to the parcial_2do_corte wiki!
+
+# 📘 Proyecto: API de Gestión de Tareas — Parcial Nº2
+
+## 📋 Descripción
+Este proyecto implementa una **API RESTful** para la **gestión de tareas**, desarrollada con **Node.js** y **Express**, aplicando una **arquitectura por capas** que separa claramente las responsabilidades en módulos especializados.  
+Cada capa cumple un rol definido para garantizar la mantenibilidad, escalabilidad y claridad del código.
+
+Cumple los lineamientos del **Parcial Nº2 – Desarrollo de Software II**, garantizando un diseño modular, limpio y alineado con buenas prácticas de desarrollo backend.
+
+---
+
+## 🧱 Arquitectura por capas
+
+La aplicación está diseñada bajo una **arquitectura por capas**, donde cada una tiene una responsabilidad específica:
+
+| Capa | Carpeta | Responsabilidad |
+|------|----------|------------------|
+| **Controller** | `/controller` | Maneja las rutas HTTP (peticiones y respuestas del cliente). |
+| **Service** | `/service` | Contiene la lógica de negocio y las validaciones. |
+| **Repository** | `/repository` | Administra los datos y simula la persistencia en memoria. |
+| **Model** | `/model` | Define la estructura de la entidad `Task`. |
+| **DTO (Data Transfer Object)** | `/dto` | Define el formato de los datos de entrada desde el cliente. |
+
+---
+
+
 ## 📚 Endpoints disponibles
 
 | Método     | Endpoint            | Descripción                      |
