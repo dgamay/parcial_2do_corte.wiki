@@ -1,4 +1,36 @@
 Welcome to the parcial_2do_corte wiki!
+## 📚 Endpoints disponibles
+
+| Método     | Endpoint            | Descripción                      |
+| ----------- | ------------------- | -------------------------------- |
+| **POST**   | `/tasks`            | Crea una nueva tarea             |
+| **GET**    | `/tasks`            | Lista todas las tareas           |
+| **GET**    | `/tasks?status=...` | Filtra tareas por estado         |
+| **PATCH**  | `/tasks/:id/status` | Actualiza el estado de una tarea |
+| **DELETE** | `/tasks/:id`        | Elimina una tarea                |
+| **GET**    | `/tasks/overdue`    | Lista tareas vencidas            |
+
+---
+
+## 🧠 Notas técnicas
+
+- El servidor se ejecuta en el puerto **3000**.  
+- Los datos se almacenan **en memoria** mediante el arreglo `tasks[]` del repositorio.  
+- Al reiniciar el servidor, las tareas se eliminan (no hay persistencia real).  
+- La aplicación sigue los principios de **separación de responsabilidades**:
+
+  - El **controller** gestiona las peticiones y respuestas.  
+  - El **service** contiene la lógica de negocio.  
+  - El **repository** maneja los datos.  
+  - El **model** define la estructura de una tarea.  
+  - El **dto** controla los datos que llegan desde el cliente.  
+
+---
+
+
+
+
+
 ```markdown
 # 🚀 Prueba los endpoints en Postman
 
@@ -70,3 +102,9 @@ Esto devolverá solo las tareas con estado "pending".
 }
 ```
 ```
+## 👨‍💻 Autor
+
+**Nombre:** Robinson Amaya  
+**Materia:** Desarrollo de Software II  
+**Institución:** Unicatólica  
+**Año:** 2025
